@@ -1,0 +1,13 @@
+{
+  "count": 40,
+  "duration_seconds": 548.72,
+  "duration_min": 6.44,
+  "duration_max": 21.584,
+  "duration_mean": 13.718,
+  "zero_sample_fraction": 0.3105129893206007,
+  "clipped_samples_normalized": 0,
+  "quiet_frames_under_minus_50_dbfs": 11905,
+  "total_full_20ms_frames": 27421,
+  "quiet_frame_fraction": 0.4341563035629627,
+  "warning": "Low-energy frames include silence; these figures do not estimate noise or SNR."
+}

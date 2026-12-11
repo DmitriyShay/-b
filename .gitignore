@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+raw/
+dataset.zip
+*.onnx
+*.onnx.json
+.env
+data/tts/
+*.pyc

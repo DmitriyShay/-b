@@ -1,0 +1,11 @@
+numpy>=1.24,<2.5
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+soundfile>=0.12
+pocketsphinx>=5.0
+jiwer>=3.0
+joblib>=1.3
+imageio-ffmpeg>=0.5
+python-telegram-bot>=21
+piper-tts>=1.3
