@@ -53,3 +53,4 @@ python train.py
 
 ## Структура
 `prepare.py`, `preprocessing.py`, `quality.py`, `transcribe.py`, `augment.py`, `train.py`, `infer.py`, `bot.py`; входы — `data/manifest.csv`, `data/audio/`; `data/tts/` создаётся при повторном синтезе; результаты — `results/`. Параметры и численные метрики указаны в отчёте. Создание Git-репозитория и отправка в ЛМС не выполнены.
+# -b
